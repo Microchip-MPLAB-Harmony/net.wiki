@@ -55,4 +55,4 @@ The MPLAB Harmony TCP/IP Stack includes the following utilities:
 * TCP/IP Discoverer - The TCP/IP Discoverer Java utility is useful in discovering the Microchip devices running the TCP/IP stack present in a network segment. The utility has been updated to support   IPV6 too. 
 
 # MPLAB Harmony TCP/IP Stack Demonstrations
-See the [release notes](https://github.com/Microchip-MPLAB-Harmony/net/blob/master/release_notes.md)for a complete list of the TCP/IP demonstrations that are part of this release.
+See the [release notes](https://github.com/Microchip-MPLAB-Harmony/net/blob/master/release_notes.md) for a complete list of the TCP/IP demonstrations that are part of this release.
