@@ -48,3 +48,8 @@ The MPLAB Harmony TCP/IP Stack is designed as a part of a system running other a
 * System command processor 
 * System console 
 * System debug services 
+
+# MPLAB Harmony TCP/IP Stack Utilities
+The MPLAB Harmony TCP/IP Stack includes the following utilities: 
+* MPFS2 - The MPFS2 Java utility that assists the application in generating the MPFS image of the files needed by the Web server has been updated. 
+* TCP/IP Discoverer - The TCP/IP Discoverer Java utility is useful in discovering the Microchip devices running the TCP/IP stack present in a network segment. The utility has been updated to support   IPV6 too. 
