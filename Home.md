@@ -17,14 +17,14 @@ Please review the Software License Agreement (mplab_harmony_license.txt) prior t
 # MPLAB Harmony TCP/IP Stack Key Features
 * Multiple interfaces - Ethernet and/or Wi-Fi interfaces are supported 
 * Dual stack with IPv4 and/or IPv6 support: 
-* * UDP and TCP sockets are capable of supporting either/or IPv4/IPv6 connections 
+  * UDP and TCP sockets are capable of supporting either/or IPv4/IPv6 connections 
 * Fully dynamic: 
-Stack initialization/deinitialization 
-Up/down interface 
-Resource management 
-Module configuration 
-Improved modularity and stack layout: 
-The stack uses the drivers and services provided by the MPLAB Harmony framework. This improvement offers better isolation, modularity, and maintainability of the stack. 
+  * Stack initialization/deinitialization 
+  * Up/down interface 
+  * Resource management 
+  * Module configuration 
+* Improved modularity and stack layout: 
+  * The stack uses the drivers and services provided by the MPLAB Harmony framework. This improvement offers better isolation, modularity, and maintainability of the stack. 
 Run-time configuration through the TCP/IP console: 
 The stack uses the System Console and Debug system services 
 Interrupt driven operation 
