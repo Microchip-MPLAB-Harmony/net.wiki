@@ -25,13 +25,13 @@ Please review the Software License Agreement (mplab_harmony_license.txt) prior t
   * Module configuration 
 * Improved modularity and stack layout: 
   * The stack uses the drivers and services provided by the MPLAB Harmony framework. This improvement offers better isolation, modularity, and maintainability of the stack. 
-Run-time configuration through the TCP/IP console: 
-The stack uses the System Console and Debug system services 
-Interrupt driven operation 
-RTOS friendly, with easy RTOS integration: 
-OSAL calls are added in all stack modules for multi-threading support 
-The BSD layer compatibility has been greatly improved, new dynamic socket options have been added as well as IPv6 support. 
-Run time benchmarking support using standard industry tools - iperf 
-The MPLAB Harmony file system (SYS FS) is used by the HTTP, FTP, SNMP, modules, among others. This makes the stack independent of the specific file structure of a particular media and allows web page storage on a multitude of storage media. 
-The stack uses the high performance MPLAB Harmony Cryptographic Library, which is a very efficient and modern implementation supporting the latest encryption and key exchanges algorithms 
-The stack security has been greatly improved by adding support of the modern wolfSSL TLS libraries 
+* Run-time configuration through the TCP/IP console: 
+  * The stack uses the System Console and Debug system services 
+* Interrupt driven operation 
+* RTOS friendly, with easy RTOS integration: 
+  * OSAL calls are added in all stack modules for multi-threading support 
+* The BSD layer compatibility has been greatly improved, new dynamic socket options have been added as well as IPv6 support. 
+* Run time benchmarking support using standard industry tools - iperf 
+* The MPLAB Harmony file system (SYS FS) is used by the HTTP, FTP, SNMP, modules, among others. This makes the stack independent of the specific file structure of a particular media and allows web page storage on a multitude of storage media. 
+* The stack uses the high performance MPLAB Harmony Cryptographic Library, which is a very efficient and modern implementation supporting the latest encryption and key exchanges algorithms 
+* The stack security has been greatly improved by adding support of the modern wolfSSL TLS libraries 
