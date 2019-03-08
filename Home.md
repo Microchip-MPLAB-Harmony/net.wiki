@@ -35,3 +35,16 @@ Please review the Software License Agreement (mplab_harmony_license.txt) prior t
 * The MPLAB Harmony file system (SYS FS) is used by the HTTP, FTP, SNMP, modules, among others. This makes the stack independent of the specific file structure of a particular media and allows web page storage on a multitude of storage media. 
 * The stack uses the high performance MPLAB Harmony Cryptographic Library, which is a very efficient and modern implementation supporting the latest encryption and key exchanges algorithms 
 * The stack security has been greatly improved by adding support of the modern wolfSSL TLS libraries 
+
+# MPLAB Harmony TCP/IP Stack Design
+![Microchip Technology](images/core_arch.png)
+![Microchip Technology](images/services_arch.png)
+
+The MPLAB Harmony TCP/IP Stack is designed as a part of a system running other applications, middleware, etc. Therefore, it makes use of the system services that are available to other modules in the system or to the application, such as: 
+* File system 
+* System interrupts 
+* System timers 
+* System device drivers 
+* System command processor 
+* System console 
+* System debug services 
