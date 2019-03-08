@@ -8,3 +8,6 @@ Prior to using this demonstration, it is recommended to review the MPLAB Harmony
 
 The sample demonstration projects are in the net/apps folder. The MAC drivers are found in the net/driver folder. Utilities that are needed for the TCP/IP stack are found in the net/utilities folder.
 
+![Microchip Technology](images/Important%20Star.png)
+**Important!**
+
