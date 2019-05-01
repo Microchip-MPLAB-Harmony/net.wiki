@@ -1,5 +1,5 @@
-# MPLABÂ® Harmony 3 TCP/IP Stack
-MPLAB Harmony 3 is an extension of the MPLABÂ® ecosystem for creating
+# MPLAB® Harmony 3 TCP/IP Stack
+MPLAB Harmony 3 is an extension of the MPLAB® ecosystem for creating
 embedded firmware solutions for Microchip 32-bit SAM and PIC microcontroller
 and microprocessor devices.  Refer to the following links for more information.
  - [Microchip 32-bit MCUs](https://www.microchip.com/design-centers/32-bit)
