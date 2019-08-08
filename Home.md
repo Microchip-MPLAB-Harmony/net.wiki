@@ -14,3 +14,4 @@ This repository contains the overview of MPLAB Harmony support for networking an
  - [MPLAB Harmony 3 Net Module](https://github.com/Microchip-MPLAB-Harmony/net)
  - [MPLAB Harmony 3 TCP/IP Help](https://microchip-mplab-harmony.github.io/net)
  - [Create your first TCP/IP Application](https://github.com/Microchip-MPLAB-Harmony/net/wiki/Create-your-first-tcpip-application)
+ - [MPLAB Harmony 2 to Harmony 3 TCP/IP Application Migration Guide](https://github.com/Microchip-MPLAB-Harmony/net/wiki/H2-to-H3-Migration)
