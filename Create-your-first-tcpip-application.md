@@ -23,7 +23,6 @@ The instructions in this tutorial assume that you have already installed the fol
  
 The following development boards can be used to develop TCP/IP applications for the respective device families. The instructions in this guide are applicable to any of these developement boards. Hardware settings are board dependent and may vary between boards.
  * [SAME70 Xplained Ultra](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320113)
- * [SAMD21 Xplained PRO](https://www.microchip.com/DevelopmentTools/ProductDetails/ATSAMD21-XPRO)
  * [SAME54 Xplained PRO](https://www.microchip.com/developmenttools/ProductDetails/ATSAME54-XPRO)
  * [SAMA5D2 Xplained Ultra](https://www.microchip.com/DevelopmentTools/ProductDetails/ATSAMA5D2C-XULT)
  * [PIC32MZ Embedded Connectivity with FPU (EF) Starter Kit](https://www.microchip.com/Developmenttools/ProductDetails/DM320007)
@@ -65,7 +64,6 @@ Refer to the following section in the TCP/IP help document for the general board
 |-------------|----------------------------------------------------------|
 | SAME70 Xplained Ultra                                                  | ATSAME70Q21B          |
 | SAMV71 Xplained Ultra                                                  | ATSAMV71Q21B          |
-| SAM D21 Xplained Pro                                                   | ATSAMD21J18A          |
 | SAM E54 Xplained Pro                                                   | ATSAME54P20A          |
 | PIC32MZ Embedded Connectivity with FPU (EF) Starter Kit                | PIC32MZ2048EFH144     |
 | PIC32MZ Embedded Graphics with Stacked DRAM (DA) Starter Kit (Crypto)  | PIC32MZ2064DAS169     |

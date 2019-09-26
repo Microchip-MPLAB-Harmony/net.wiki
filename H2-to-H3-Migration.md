@@ -197,14 +197,13 @@ c.  In the Configuration Settings dialog window, fill in or select the
         device part number based on the demonstration board that you are
         using. For this example:
 
-  |Target Board                        |                                    Traget Device|
-  |------------------------------------|----------------------------------- -------------|
-  |SAME70 Xplained Ultra               |                                    ATSAME70Q21B |
-  |SAMV71 Xplained Ultra               |                                    ATSAMV71Q21B |
-  |SAM D21 Xplained Pro                |                                    ATSAMD21J18A |
-  |SAM E54 Xplained Pro                |                                    ATSAME54P20A |
-  |PIC32MZ Embedded Connectivity with FPU (EF) Starter Kit   |              PIC32MZ2048EFH144 |
-  |PIC32MZ Embedded Graphics with Stacked DRAM (DA) Starter Kit (Crypto) |  PIC32MZ2064DAS169 |
+ | Target Board| Traget Device |
+|-------------|----------------------------------------------------------|
+| SAME70 Xplained Ultra                                                  | ATSAME70Q21B          |
+| SAMV71 Xplained Ultra                                                  | ATSAMV71Q21B          |
+| SAM E54 Xplained Pro                                                   | ATSAME54P20A          |
+| PIC32MZ Embedded Connectivity with FPU (EF) Starter Kit                | PIC32MZ2048EFH144     |
+| PIC32MZ Embedded Graphics with Stacked DRAM (DA) Starter Kit (Crypto)  | PIC32MZ2064DAS169     |
 
 -   After selecting the target device, Click *Finish* to launch the MHC.
 
